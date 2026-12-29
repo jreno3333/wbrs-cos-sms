@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WBRS Support alerts: SMS opt-in</title>
+  <style>
+    :root {
+      --orange: #F28C28;
+      --slate: #8497B0;
+      --text: #404040;
+      --ink: #202124;
+      --muted: #5f6368;
+      --line: #e6e6e6;
+      --card: #f7f7f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Calibri, "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: #f4f5f7;
+      line-height: 1.5;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 18px 64px; }
+    header { margin-bottom: 22px; }
+    h1 {
+      font-family: Oswald, "Arial Narrow", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #2b2b2b;
+      font-size: 32px;
+      margin: 0 0 8px;
+    }
+    .rule { height: 0; border: 0; border-top: 2px solid var(--orange); margin: 0 0 3px; }
+    .rule2 { height: 0; border: 0; border-top: 1px solid var(--orange); margin: 0 0 12px; }
+    .sub { font-style: italic; color: #6b6b6b; margin: 0; }
+    section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px 22px 8px;
+      margin: 16px 0;
+      box-shadow: 0 1px 2px rgba(13,20,36,0.06);
+    }
+    h2 { font-size: 20px; color: var(--ink); margin: 0 0 10px; }
+    h3 { font-size: 16px; color: var(--ink); margin: 18px 0 6px; }
+    p, li { font-size: 15px; }
+    a { color: #b35f10; }
+    .preview {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #f0c48a;
+      background: #fff8f0;
+      border-radius: 16px;
+      padding: 16px 16px 16px 20px;
+      margin: 12px 0 16px;
+    }
+    .preview .bar {
+      position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--orange);
+    }
+    .preview-head { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+    .icon {
+      width: 44px; height: 44px; border-radius: 12px; background: #fde8d0;
+      display: grid; place-items: center; flex: 0 0 auto; color: var(--orange);
+    }
+    .preview-title { font-weight: 700; color: var(--ink); font-size: 16px; }
+    .preview-copy { color: var(--muted); font-size: 13px; }
+    label.consent {
+      display: flex; gap: 10px; align-items: flex-start;
+      background: #fff; border: 1.5px solid #dadce0; border-radius: 12px; padding: 12px;
+    }
+    label.consent input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--orange); }
+    .phone-label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin: 12px 0 4px; }
+    input[type=tel] {
+      width: 100%; min-height: 46px; border: 1.5px solid #dadce0; border-radius: 12px;
+      padding: 0 12px; font-size: 16px; background: #fff;
+    }
+    .send {
+      display: block; width: 100%; margin-top: 12px; min-height: 48px; border: 0;
+      border-radius: 12px; background: var(--orange); color: #fff; font-weight: 700; font-size: 15px;
+    }
+    .later {
+      display: block; width: 100%; margin-top: 6px; min-height: 40px; border: 0;
+      background: transparent; color: var(--muted); font-weight: 600; font-size: 14px;
+    }
+    .caption { font-size: 12px; color: #6b6b6b; margin-top: 6px; }
+    footer {
+      margin-top: 28px; background: #595959; color: #fff; border-radius: 8px;
+      padding: 10px 14px; font-size: 13px; display: flex; justify-content: space-between;
+    }
+  
+    nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; }
+    figure { margin: 14px 0 18px; }
+    figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+    figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+    blockquote { margin: 10px 0; padding: 12px 16px; background: var(--card); border-left: 4px solid var(--orange); border-radius: 6px; font-size: 15px; overflow-wrap: anywhere; }
+    blockquote.consent-text { background: #fff8f0; border: 1.5px solid #f0c48a; border-left: 6px solid var(--orange); }
+    footer { flex-wrap: wrap; gap: 8px; }
+    footer a { color: #fff; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; }
+    @media (max-width: 480px) { h1 { font-size: 27px; } section { padding: 18px 14px 6px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>WBRS Support alerts</h1>
+      <hr class="rule">
+      <hr class="rule2">
+      <p class="sub">WBRS Support Portal SMS opt-in · WBRS LLC · Last updated December 29, 2026</p>
+      <nav aria-label="WBRS Support alerts">
+        <a href="./">SMS opt-in</a>
+        <a href="privacy/">Privacy Policy</a>
+        <a href="terms/">Terms</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>About this program</h2>
+      <p>WBRS Support alerts is an optional internal SMS program operated by <strong>WBRS LLC</strong> for the WBRS Support Portal at <a href="https://support.wbrssystem.com">support.wbrssystem.com</a>.</p>
+      <ul>
+        <li><strong>Who receives texts:</strong> only internal WBRS support technicians and agents who have opted in and verified their mobile number. We do not send these texts to end users or guests.</li>
+        <li><strong>What we send:</strong> alerts when a support request is submitted or assigned to that technician or agent, plus the one-time code used to verify their mobile number.</li>
+        <li><strong>Sender:</strong> WBRS LLC, from +1 (865) 347-1201 (+18653471201).</li>
+        <li><strong>Purpose:</strong> operational support alerts only. We do not send marketing or promotional messages through this program.</li>
+      </ul>
+    </section>
+
+    <section id="opt-in">
+      <h2>How you opt in</h2>
+      <p>Opt-in takes place only in the signed-in technician's or agent's profile in the WBRS Support Portal. This public page shows that process and does not collect phone numbers.</p>
+      <figure>
+        <img src="opt-in-mockup.png" width="1352" height="1649" alt="Mockup of the WBRS Support Portal profile showing the mobile number field and an unchecked consent box for WBRS Support alert texts.">
+        <figcaption>Mockup of the planned WBRS Support Portal profile opt-in screen. This image is an illustration, not a screenshot of the live portal. The consent box is unchecked by default.</figcaption>
+      </figure>
+
+      <h3>Consent text</h3>
+      <blockquote class="consent-text">I agree to receive WBRS Support alert texts about support requests submitted or assigned to me. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. See our <a href="privacy/">Privacy Policy</a> and <a href="terms/">Terms</a>.</blockquote>
+
+      <ol>
+        <li>The technician or agent signs in to <a href="https://support.wbrssystem.com">support.wbrssystem.com</a> and opens their profile.</li>
+        <li>They enter their own mobile number.</li>
+        <li>They check the consent box, which is unchecked by default. No verification code or alert is sent unless they check it.</li>
+        <li>They enter the 6-digit code we text to that number. Alerts begin only after the number is confirmed.</li>
+      </ol>
+      <p>WBRS LLC stores the consent record with a timestamp, the mobile number, the version of the consent text, and the source of the consent.</p>
+      <p>Opting in is <strong>optional and is not a condition of employment or of using the WBRS Support Portal</strong>. Technicians and agents who do not opt in can still use the portal and see support requests there.</p>
+    </section>
+
+    <section>
+      <h2>Sample messages</h2>
+      <p>Verification code:</p>
+      <blockquote>WBRS Support alerts: your verification code is 123456. Enter it in your WBRS Support Portal profile. If you did not request this code, ignore this message.</blockquote>
+      <p>New support request:</p>
+      <blockquote>WBRS Support alerts: a new support request, #1042, was submitted. View it at https://support.wbrssystem.com. Reply STOP to opt out, HELP for help.</blockquote>
+      <p>Assigned support request:</p>
+      <blockquote>WBRS Support alerts: support request #1042 was assigned to you. View it at https://support.wbrssystem.com. Reply STOP to opt out, HELP for help.</blockquote>
+    </section>
+
+    <section>
+      <h2>Message frequency and cost</h2>
+      <p>Message frequency varies depending on how many support requests are submitted or assigned. Msg &amp; data rates may apply.</p>
+    </section>
+
+    <section>
+      <h2>How to stop or get help</h2>
+      <h3>Stop alerts</h3>
+      <p>Reply <strong>STOP</strong> to any message to opt out. We honor STOP replies immediately and stop sending alerts to that number. You will receive one confirmation:</p>
+      <blockquote>You are unsubscribed from WBRS Support alerts. No more messages will be sent. Reply START to resubscribe.</blockquote>
+      <p><strong>STOPALL</strong>, <strong>UNSUBSCRIBE</strong>, <strong>CANCEL</strong>, <strong>END</strong>, and <strong>QUIT</strong> also work. You can also opt out at any time from your profile in the WBRS Support Portal.</p>
+      <p>Reply <strong>START</strong> from your previously verified number to resubscribe, or opt in again through your profile.</p>
+      <h3>Get help</h3>
+      <p>Reply <strong>HELP</strong> to any message. We will respond:</p>
+      <blockquote>WBRS Support alerts: for help email support@wbrssystem.com. Reply STOP to opt out.</blockquote>
+      <p>You can also email <a href="mailto:support@wbrssystem.com">support@wbrssystem.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>Privacy Policy and Terms</h2>
+      <p>Read our <a href="privacy/">Privacy Policy</a> and <a href="terms/">Terms</a>. Mobile numbers and SMS opt-in data are not shared with or sold to third parties or affiliates for marketing or promotional purposes.</p>
+      <p>Carriers are not liable for delayed or undelivered messages.</p>
+    </section>
+
+    <footer>
+      <span>WBRS LLC</span>
+      <span class="links"><a href="privacy/">Privacy Policy</a><a href="terms/">Terms</a><a href="mailto:support@wbrssystem.com">Contact</a></span>
+    </footer>
+  </main>
+</body>
+</html>
